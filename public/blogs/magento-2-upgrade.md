@@ -1,5 +1,3 @@
-# How a Magento 2 Upgrade Broke Our Multi-Website Setup (And Why the Problem Wasn't Magento)
-
 A few weeks ago, I was working on a Magento 2 upgrade for a project that hosts multiple websites under a single Magento installation.
 
 The upgrade itself went smoothly. Deployment completed successfully, Magento commands ran without errors, and our initial testing didn't reveal any major issues.

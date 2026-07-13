@@ -1,5 +1,3 @@
-# How a Cached Cloudflare 403 Response Masqueraded as a Magento Frontend Failure
-
 A few days ago, I faced one of those production issues that initially looked like a Magento deployment problem but eventually turned out to be something completely different.
 
 The interesting part was that the issue could not be reproduced internally for quite some time, even though customers were actively experiencing it.

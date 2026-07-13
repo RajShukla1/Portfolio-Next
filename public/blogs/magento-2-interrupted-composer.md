@@ -1,5 +1,3 @@
-# Magento 2 Upgrade Issue: Missing setup Directory After an Interrupted Composer Install
-
 Magento upgrades are usually straightforward when all prerequisites are in place, but sometimes an interrupted Composer operation can leave the project in an inconsistent state.
 
 Recently, while reviewing an upgrade process, I noticed an issue that may save other Magento developers several hours of debugging.

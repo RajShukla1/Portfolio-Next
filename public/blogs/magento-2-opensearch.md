@@ -1,5 +1,3 @@
-# How I Solved Invalid Configurable Product Filter Combinations in Magento 2 OpenSearch
-
 While working on a Magento 2 project recently, I came across an interesting search requirement that Magento's default layered navigation couldn't satisfy out of the box.
 
 The project involved configurable products representing industrial fasteners. Customers frequently filtered products using attributes such as Length and Thread Size. The requirement sounded straightforward at first, but implementing it required a custom OpenSearch indexing and querying strategy.

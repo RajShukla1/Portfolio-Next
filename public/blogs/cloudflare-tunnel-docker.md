@@ -1,5 +1,3 @@
-# Exposing Local Docker Projects to the World with Cloudflare Tunnels
-
 If you've ever needed to show a local development project to a client, or test webhooks from a third-party service like Stripe or PayPal, you know the struggle. 
 
 Historically, the solutions were either risky (messing with router port forwarding) or restrictive (using tools like ngrok, which often require paid plans for custom domains and have session limits).
